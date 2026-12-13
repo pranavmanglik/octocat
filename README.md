@@ -2,35 +2,38 @@ Pranav
 
 Independent Developer · Open Source Builder
 
-Exploring technology, understanding systems, and turning ideas into things.
+Exploring technology, engineering, and ideas worth bringing to life.
 
 ---
 
-About
+About Me
 
-I'm an independent developer interested in software engineering, technology, and the ideas behind the things we build.
+I'm an independent developer interested in understanding how things work and building software around interesting ideas.
 
-I enjoy exploring unfamiliar concepts, experimenting with different approaches, and understanding how things work beneath the surface.
+I enjoy exploring different areas of technology, experimenting with new approaches, and learning through implementation.
 
-I don't like limiting curiosity to a particular domain. There's always something new worth learning and building.
+My interests aren't confined to a particular domain. I'm equally drawn to engineering, creativity, and the process of discovering something new.
 
 Open Source
 
-"Undreamt →" (https://github.com/undreamt-oss)
+"Undreamt ↗" (https://github.com/undreamt-oss)
 
-An independent open-source initiative focused on experimentation, engineering, and building software.
+An independent open-source initiative for exploring ideas and building software.
 
-Interests
+Areas of Interest
 
-- Software engineering & system architecture
-- Artificial intelligence & emerging technologies
-- Open-source software & developer tooling
-- Music, storytelling & creative exploration
+Area| Interests
+Engineering| Software architecture, systems design
+Technology| AI, emerging technologies
+Open Source| Developer tools, reusable software
+Creativity| Music, storytelling, design
 
 Technologies
 
-"Python" "Rust" "TypeScript" "JavaScript" "Linux" "Git" "Docker" "Vue"
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,linux,git,docker,vue&theme=dark" alt="Technologies" />
+</p>---
 
----
-
-Still exploring. Still learning. Still building.
+<p align="center">
+  *Curious by nature. Building along the way.*
+</p>
