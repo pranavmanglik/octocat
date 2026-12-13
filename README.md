@@ -1,122 +1,89 @@
 <!--
-  PRANAV — GITHUB PROFILE
-  Theme: Retro Digital / Monochrome
-  A personal corner of the internet.
---><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=180&section=header&text=PRANAV&fontSize=65&fontColor=eeeeee&fontAlignY=45&desc=WELCOME%20TO%20MY%20LITTLE%20CORNER%20OF%20THE%20INTERNET&descSize=11&descAlignY=72&descColor=888888" /><br/><pre>
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│   SYSTEM STATUS: CURIOUS                             │
-│   MODE: EXPLORATION                                  │
-│   LOCATION: SOMEWHERE BETWEEN IDEAS & REALITY        │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-</pre><p>
-  <samp>
-    [ ABOUT ] &nbsp; [ INTERESTS ] &nbsp; [ OPEN SOURCE ] &nbsp; [ ELSEWHERE ]
-  </samp>
-</p></div>---
-
-<div align="center">"01. WHO AM I?"
-
-</div>Name       : Pranav
-Occupation : Independent Builder
-Mindset    : Always exploring
-Status     : Work in progress
-
-I'm someone who enjoys understanding how things work, exploring unfamiliar ideas, and creating things along the way.
-
-Technology is a big part of that, but curiosity doesn't really have a particular domain.
-
-I like experimenting, questioning assumptions, connecting seemingly unrelated ideas, and occasionally getting lost in something completely unexpected.
-
-I don't have everything figured out. That's part of the fun.
-
----
-
-<div align="center">"02. THINGS THAT KEEP ME INTERESTED"
-
-</div><table width="100%">
+  PRANAV | GitHub Profile
+  Design: Modern Retro Editorial
+  Palette: Monochrome
+--><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101010&height=190&section=header&text=PRANAV&fontSize=64&fontColor=F2F2F2&fontAlignY=43&desc=INDEPENDENT%20BUILDER%20%2F%20CURIOUS%20MIND&descSize=12&descAlignY=70&descColor=999999" /><br/><p>
+  <samp>TECHNOLOGY &nbsp; / &nbsp; IDEAS &nbsp; / &nbsp; CREATIVITY &nbsp; / &nbsp; EXPLORATION</samp>
+</p></div><br/><table width="100%">
 <tr>
-<td width="50%" valign="top">[ 01 ] TECHNOLOGY
+<td width="68%" valign="middle">A LITTLE ABOUT ME
 
-Exploring how things work beneath the surface. Software, systems, architecture, and everything in between.
+I'm Pranav — an independent developer with a curiosity for technology, engineering, and the ideas that shape the world around us.
 
-</td>
-<td width="50%" valign="top">[ 02 ] IDEAS
+I enjoy exploring unfamiliar concepts, understanding how things work, and turning interesting ideas into something tangible.
 
-Questioning things, connecting concepts, and looking at familiar problems from unfamiliar perspectives.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">[ 03 ] CREATIVITY
-
-Music, storytelling, design, and the occasional creative obsession.
+My interests aren't limited to a particular discipline. I appreciate the process of learning, experimenting, and discovering new perspectives.
 
 </td>
-<td width="50%" valign="top">[ 04 ] EXPLORATION
-
-Learning something new simply because it exists and seems interesting.
+<td width="32%" align="center" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rounded&color=202020&height=180&section=header&text=P.&fontSize=90&fontColor=EEEEEE" width="100%" /><sub>PERSONAL ARCHIVE / 001</sub>
 
 </td>
 </tr>
 </table>---
 
-<div align="center">"03. A LITTLE SOMETHING CALLED UNDREAMT"
+<div align="center">01   /   AREAS OF INTEREST
 
-<br/><pre>
- _   _ _   _ ____  ____  _____    _    __  __ _____
-| | | | \ | |  _ \|  _ \| ____|  / \  |  \/  | ____|
-| | | |  \| | | | | |_) |  _|   / _ \ | |\/| |  _|
-| |_| | |\  | |_| |  _ <| |___ / ___ \| |  | | |___
- \___/|_| \_|____/|_| \_\_____/_/   \_\_|  |_|_____|
-</pre>An open-source initiative.
+</div><table width="100%">
+<tr>
+<td width="50%" valign="top">01. Technology
 
-A space for ideas to become software through experimentation, engineering, and collaboration.
+Software, engineering, systems, and the evolving digital landscape.
+
+</td>
+<td width="50%" valign="top">02. Exploration
+
+Learning unfamiliar subjects, questioning assumptions, and connecting ideas.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">03. Open Source
+
+Creating, sharing, and contributing to software that others can use.
+
+</td>
+<td width="50%" valign="top">04. Creativity
+
+Music, storytelling, design, and ideas beyond the technical world.
+
+</td>
+</tr>
+</table>---
+
+<div align="center">02   /   OPEN SOURCE
+
+<br/><img src="https://capsule-render.vercel.app/api?type=rect&color=161616&height=105&section=header&text=UNDREAMT&fontSize=36&fontColor=EEEEEE&fontAlign=50&fontAlignY=50" width="100%" /><br/>An independent open-source initiative.
+
+A space for exploring ideas, engineering software, and making things available to the wider developer community.
 
 <br/><a href="https://github.com/undreamt-hq">
-  <img src="https://img.shields.io/badge/EXPLORE_UNDREAMT-eeeeee?style=for-the-badge&logo=github&logoColor=000000&labelColor=eeeeee" />
+  <img src="https://img.shields.io/badge/EXPLORE_UNDREAMT-EEEEEE?style=for-the-badge&logo=github&logoColor=111111" />
 </a></div>---
 
-<div align="center">"04. THE TOOLBOX"
+<div align="center">03   /   MY DIGITAL TOOLBOX
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,linux,git,github,docker,vue&theme=dark" />
-</p><sub>Just tools. Not an identity.</sub>
+<br/><img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,linux,git,github,docker,vue&theme=dark" /><br/><br/>
+
+<sub>A collection of tools I explore and work with.</sub>
 
 </div>---
 
-<div align="center">"05. BEYOND THE SCREEN"
+<div align="center">04   /   BEYOND TECHNOLOGY
+
+<br/>Music in the background. Stories waiting to be told. Ideas worth exploring.
+
+I find creativity in different places, and sometimes the most interesting discoveries happen outside the world of code.
 
 <br/><pre>
-          .        *          .       +
-     *          .       .          *
-                ___________
-               /           \
-              /  THE OTHER  \
-             /     SIDE      \
-            /_________________\
-         .        *       .          +
-</pre>Music playing somewhere in the background.
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Stories waiting to be written.
+       OBSERVE  /  QUESTION  /  EXPLORE
 
-Questions without immediate answers.
-
-And an unreasonable number of things left to explore.
-
-</div>---
-
-<div align="center"><pre>
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│    END OF PAGE.                                      │
-│                                                      │
-│    BUT DEFINITELY NOT THE END OF THE STORY.          │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-</pre><samp>© PRANAV · MADE WITH CURIOSITY, NOT A TEMPLATE.</samp>
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</pre><br/><i>Always a work in progress.</i>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=45&section=footer" width="100%" /></div>
+<sub>© PRANAV   ·   BUILT WITH CURIOSITY</sub>
+
+</div><br/><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101010&height=45&section=footer" />
