@@ -19,7 +19,7 @@ An independent open-source initiative focused on experimentation, engineering, a
 
 ## 02 — Areas of Interest
 
-| | |
+
 |:---|:---|
 | **Engineering** | Software architecture & systems design |
 | **Technology** | AI & emerging technologies |
