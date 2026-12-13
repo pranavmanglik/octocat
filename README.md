@@ -24,8 +24,6 @@ An independent open-source initiative focused on experimentation, engineering, a
 | **Engineering** | Software architecture & systems design |
 | **Technology** | AI & emerging technologies |
 | **Open Source** | Developer infrastructure & reusable software |
-| **Creativity** | Music, storytelling & design |
-
 ---
 
 ## 03 — Beyond Code
