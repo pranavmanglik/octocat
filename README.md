@@ -1,90 +1,122 @@
 <!--
-  GitHub Profile README
-  Design: Minimal Editorial / Dark Digital
---><div align="center">  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=PRANAV&fontSize=48&fontColor=ffffff&fontAlignY=50&desc=An%20independent%20mind%20in%20progress.&descSize=13&descAlignY=78&descColor=9ca3af" width="100%" />  <br/>  <p>
-    <samp>
-      EXPLORING IDEAS · BUILDING THINGS · STAYING CURIOUS
-    </samp>
-  </p>  <a href="https://github.com/undreamt-hq">
-    <img src="https://img.shields.io/badge/OPEN%20SOURCE-UNDREAMT-161b22?style=flat-square&labelColor=161b22&color=8b949e" />
-  </a><br/><br/>
+  PRANAV — GITHUB PROFILE
+  Theme: Retro Digital / Monochrome
+  A personal corner of the internet.
+--><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=180&section=header&text=PRANAV&fontSize=65&fontColor=eeeeee&fontAlignY=45&desc=WELCOME%20TO%20MY%20LITTLE%20CORNER%20OF%20THE%20INTERNET&descSize=11&descAlignY=72&descColor=888888" /><br/><pre>
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│   SYSTEM STATUS: CURIOUS                             │
+│   MODE: EXPLORATION                                  │
+│   LOCATION: SOMEWHERE BETWEEN IDEAS & REALITY        │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+</pre><p>
+  <samp>
+    [ ABOUT ] &nbsp; [ INTERESTS ] &nbsp; [ OPEN SOURCE ] &nbsp; [ ELSEWHERE ]
+  </samp>
+</p></div>---
 
-  <a href="https://github.com/">
-    <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Independent%20Builder-161b22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always%20Learning-161b22?style=flat-square" /></div><br/><table>
-  <tr>
-    <td width="65%" valign="top">01 — INTRODUCTION
+<div align="center">"01. WHO AM I?"
 
-I'm Pranav.
+</div>Name       : Pranav
+Occupation : Independent Builder
+Mindset    : Always exploring
+Status     : Work in progress
 
-An independent developer interested in technology, engineering, and the ideas that shape the digital world.
+I'm someone who enjoys understanding how things work, exploring unfamiliar ideas, and creating things along the way.
 
-I enjoy exploring unfamiliar concepts, understanding how things work beneath the surface, and turning interesting ideas into something tangible.
+Technology is a big part of that, but curiosity doesn't really have a particular domain.
 
-I don't like limiting curiosity to a particular domain. There's always something new worth understanding.
+I like experimenting, questioning assumptions, connecting seemingly unrelated ideas, and occasionally getting lost in something completely unexpected.
 
-</td>
-<td width="35%" align="center" valign="middle">
+I don't have everything figured out. That's part of the fun.
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af&icon_color=8b949e&hide_title=true" width="100%" /></td>
+---
 
-  </tr>
-</table><br/><div align="center">02 — A PLACE FOR IDEAS
+<div align="center">"02. THINGS THAT KEEP ME INTERESTED"
 
-</div><table>
-  <tr>
-    <td align="center" width="100%">  <h2>UNDREAMT</h2>
-  <p><i>Ideas deserve to become something.</i></p>
-  <p>
-    An open-source initiative focused on experimentation,
-    engineering, and building software.
-  </p>
-  <a href="https://github.com/undreamt-hq">
-    <img src="https://img.shields.io/badge/EXPLORE%20UNDREAMT-ffffff?style=for-the-badge&logo=github&logoColor=000000&labelColor=ffffff" />
-  </a>
+</div><table width="100%">
+<tr>
+<td width="50%" valign="top">[ 01 ] TECHNOLOGY
+
+Exploring how things work beneath the surface. Software, systems, architecture, and everything in between.
 
 </td>
+<td width="50%" valign="top">[ 02 ] IDEAS
 
-  </tr>
-</table><br/><div align="center">03 — THINGS THAT INTEREST ME
+Questioning things, connecting concepts, and looking at familiar problems from unfamiliar perspectives.
 
-</div><table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⌘ Technology</h3>
-      <p>Software engineering, architecture, systems, and emerging technologies.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Exploration</h3>
-      <p>Learning unfamiliar disciplines, questioning assumptions, and experimenting.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⌘ Open Source</h3>
-      <p>Building, sharing, collaborating, and making useful things accessible.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Creativity</h3>
-      <p>Music, storytelling, philosophy, and the occasional rabbit hole.</p>
-    </td>
-  </tr>
-</table><br/><div align="center">04 — THE TOOLBOX
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">[ 03 ] CREATIVITY
+
+Music, storytelling, design, and the occasional creative obsession.
+
+</td>
+<td width="50%" valign="top">[ 04 ] EXPLORATION
+
+Learning something new simply because it exists and seems interesting.
+
+</td>
+</tr>
+</table>---
+
+<div align="center">"03. A LITTLE SOMETHING CALLED UNDREAMT"
+
+<br/><pre>
+ _   _ _   _ ____  ____  _____    _    __  __ _____
+| | | | \ | |  _ \|  _ \| ____|  / \  |  \/  | ____|
+| | | |  \| | | | | |_) |  _|   / _ \ | |\/| |  _|
+| |_| | |\  | |_| |  _ <| |___ / ___ \| |  | | |___
+ \___/|_| \_|____/|_| \_\_____/_/   \_\_|  |_|_____|
+</pre>An open-source initiative.
+
+A space for ideas to become software through experimentation, engineering, and collaboration.
+
+<br/><a href="https://github.com/undreamt-hq">
+  <img src="https://img.shields.io/badge/EXPLORE_UNDREAMT-eeeeee?style=for-the-badge&logo=github&logoColor=000000&labelColor=eeeeee" />
+</a></div>---
+
+<div align="center">"04. THE TOOLBOX"
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,linux,git,github,docker,vue&theme=dark" />
-</p><sub>Tools change. Curiosity stays.</sub>
+</p><sub>Just tools. Not an identity.</sub>
 
-</div><br/><div align="center">05 — ACTIVITY
+</div>---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=9ca3af&line=8b949e&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" /></div><br/><div align="center">---
+<div align="center">"05. BEYOND THE SCREEN"
 
-STILL FIGURING THINGS OUT.
+<br/><pre>
+          .        *          .       +
+     *          .       .          *
+                ___________
+               /           \
+              /  THE OTHER  \
+             /     SIDE      \
+            /_________________\
+         .        *       .          +
+</pre>Music playing somewhere in the background.
 
-<i>Somewhere between what is known and what could be.</i>
+Stories waiting to be written.
 
-<br/><sub>© PRANAV · BUILT WITH CURIOSITY.</sub>
+Questions without immediate answers.
 
-</div>
+And an unreasonable number of things left to explore.
+
+</div>---
+
+<div align="center"><pre>
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│    END OF PAGE.                                      │
+│                                                      │
+│    BUT DEFINITELY NOT THE END OF THE STORY.          │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+</pre><samp>© PRANAV · MADE WITH CURIOSITY, NOT A TEMPLATE.</samp>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=45&section=footer" width="100%" /></div>
