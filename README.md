@@ -11,8 +11,6 @@ I enjoy exploring unfamiliar concepts, experimenting with different approaches, 
 
 ## 01 — Open Source
 
-### [UNDREAMT ↗](https://github.com/undreamt-oss)
-
 An independent open-source initiative focused on experimentation, engineering, and building software.
 
 [![Undreamt](https://img.shields.io/badge/Explore-Undreamt-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/undreamt-oss)
