@@ -1,4 +1,3 @@
-
 # Hello, I'm Pranav.
 
 > Exploring ideas, understanding systems, and building things along the way.
@@ -19,11 +18,12 @@ An independent open-source initiative focused on experimentation, engineering, a
 
 ## 02 — Areas of Interest
 
-
+| Area | Interests |
 |:---|:---|
 | **Engineering** | Software architecture & systems design |
 | **Technology** | AI & emerging technologies |
 | **Open Source** | Developer infrastructure & reusable software |
+
 ---
 
 ## 03 — Beyond Code
@@ -31,3 +31,7 @@ An independent open-source initiative focused on experimentation, engineering, a
 Not everything begins or ends with code.
 
 Music, storytelling, creative exploration, and ideas from entirely different disciplines are all part of the journey.
+
+---
+
+*Always exploring. Always learning.*
