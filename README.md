@@ -1,4 +1,3 @@
-![Header](https://capsule-render.vercel.app/api?type=rect&color=111111&height=170&section=header&text=PRANAV&fontSize=55&fontColor=FFFFFF&fontAlignY=42&desc=INDEPENDENT%20DEVELOPER%20%2F%20OPEN%20SOURCE%20BUILDER&descSize=12&descColor=999999&descAlignY=72)
 
 # Hello, I'm Pranav.
 
@@ -36,7 +35,3 @@ An independent open-source initiative focused on experimentation, engineering, a
 Not everything begins or ends with code.
 
 Music, storytelling, creative exploration, and ideas from entirely different disciplines are all part of the journey.
-
----
-
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=111111&height=85&section=footer&text=STILL%20EXPLORING.%20STILL%20BUILDING.&fontSize=16&fontColor=BBBBBB&fontAlignY=50)
