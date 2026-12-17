@@ -1,37 +1,37 @@
 # Hello, I'm Pranav.
 
-> Exploring ideas, understanding systems, and building things along the way.
+I'm an independent developer with a general interest in technology, engineering, and the ideas that shape the way we build and interact with things.
 
-I'm an independent developer interested in technology, engineering, and the ideas behind the things we build.
+I have always been curious about how things work, why they are designed a certain way, and what possibilities exist beyond established approaches. This curiosity often leads me across different subjects, disciplines, and areas of technology.
 
-I enjoy exploring unfamiliar concepts, experimenting with different approaches, and turning interesting ideas into practical implementations.
+I don't particularly associate myself with one domain or define my work around a fixed set of interests. I enjoy exploring different concepts, learning unfamiliar technologies, experimenting with ideas, and understanding perspectives beyond my immediate field of knowledge.
 
----
+## A Little About What I Do
 
-## 01 — Open Source
+Much of my time is spent learning, researching, experimenting, and building. Sometimes that means working on a software project, exploring an architectural concept, studying a new technology, or simply trying to understand an idea that caught my attention.
 
-An independent open-source initiative focused on experimentation, engineering, and building software.
+I find value in both the process of building something and the process of understanding it. Not every exploration needs to turn into a project, and not every idea needs an immediate application. Sometimes, learning something new is worthwhile in itself.
 
-[![Undreamt](https://img.shields.io/badge/Explore-Undreamt-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/undreamt-oss)
+Open source is an important part of this journey. It provides an opportunity to work in the open, exchange ideas, learn from different approaches, and contribute to something beyond individual work.
 
----
+## My Perspective
 
-## 02 — Areas of Interest
+I appreciate thoughtful engineering, practical solutions, and well-considered design. I believe good work comes from understanding the problem before attempting to solve it, being willing to question assumptions, and recognising that there is rarely only one way to approach something.
 
-| Area | Interests |
-|:---|:---|
-| **Engineering** | Software architecture & systems design |
-| **Technology** | AI & emerging technologies |
-| **Open Source** | Developer infrastructure & reusable software |
+I also believe that learning should remain an ongoing process. Technologies change, ideas evolve, and there is always something new to discover. Maintaining that willingness to learn and reconsider existing knowledge is something I consider important.
 
----
+## Outside the Work
 
-## 03 — Beyond Code
+My interests extend beyond development and technology. I enjoy exploring different subjects, creative ideas, design, music, and the many things that offer a different perspective on the world.
 
-Not everything begins or ends with code.
+I prefer keeping room for curiosity rather than limiting myself to a particular category or discipline.
 
-Music, storytelling, creative exploration, and ideas from entirely different disciplines are all part of the journey.
+## Finally
 
----
+This profile is a small representation of what I explore, learn, and build along the way. Some things may develop into larger projects, others may remain experiments, and some may simply be a record of an idea worth exploring.
 
-*Always exploring. Always learning.*
+Whatever the subject, I hope to keep learning, creating, and contributing wherever I can.
+
+Thank you for stopping by.
+
+**— Pranav**
